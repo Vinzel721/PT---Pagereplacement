@@ -1,4 +1,4 @@
-# Page Replacement Simulator
+# That Time I Got Replaced By A Page
 
 A console-based Python program that simulates page replacement algorithms. You enter a reference string and a number of page frames, pick an algorithm from a menu, and the program prints a step-by-step table showing the frame contents, whether each reference was a **HIT** or a **FAULT**, and the final hit/fault totals and ratios.
 
